@@ -22,5 +22,17 @@
   "exec": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
+  },
+  "Zabal": {
+    "deletion_count": 0,
+    "nsfw_deletion_count": 1
+  },
+  "Urizen": {
+    "deletion_count": 0,
+    "nsfw_deletion_count": 1
+  },
+  "zeez": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
   }
 }
