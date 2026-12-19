@@ -4,7 +4,23 @@
     "nsfw_deletion_count": 0
   },
   "xiaomi1991": {
-    "deletion_count": 5,
+    "deletion_count": 7,
+    "nsfw_deletion_count": 0
+  },
+  "Iliveinaqube": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "qingfeng": {
+    "deletion_count": 0,
+    "nsfw_deletion_count": 2
+  },
+  "HumanoidIN": {
+    "deletion_count": 0,
+    "nsfw_deletion_count": 3
+  },
+  "exec": {
+    "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
 }
