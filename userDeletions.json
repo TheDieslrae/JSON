@@ -4,7 +4,7 @@
     "nsfw_deletion_count": 0
   },
   "xiaomi1991": {
-    "deletion_count": 7,
+    "deletion_count": 8,
     "nsfw_deletion_count": 0
   },
   "Iliveinaqube": {
@@ -32,6 +32,14 @@
     "nsfw_deletion_count": 1
   },
   "zeez": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Vail": {
+    "deletion_count": 7,
+    "nsfw_deletion_count": 0
+  },
+  "goodstudent": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
