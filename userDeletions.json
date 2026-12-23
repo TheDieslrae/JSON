@@ -54,5 +54,17 @@
   "Barbwire": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
+  },
+  "nixeaton": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "starcraft": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "bibfortuna": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
   }
 }
