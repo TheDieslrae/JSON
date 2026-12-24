@@ -48,7 +48,7 @@
     "nsfw_deletion_count": 0
   },
   "Lonya": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "Barbwire": {
@@ -64,10 +64,14 @@
     "nsfw_deletion_count": 0
   },
   "bibfortuna": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "piizhju6l": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Spline": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
