@@ -32,7 +32,7 @@
     "nsfw_deletion_count": 1
   },
   "Urizen": {
-    "deletion_count": 0,
+    "deletion_count": 1,
     "nsfw_deletion_count": 1
   },
   "zeez": {
@@ -88,6 +88,38 @@
     "nsfw_deletion_count": 0
   },
   "saveondisc": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "VidiM": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "DynamiteDuxer": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "GPerson": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "crystal123": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "djdingo": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "yangfafaf": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "acexxxxx": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "coonu": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
