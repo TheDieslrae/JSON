@@ -3,6 +3,10 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
+  "zeez": {
+    "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
   "ModManMatt": {
     "deletion_count": 2,
     "nsfw_deletion_count": 0
@@ -20,7 +24,7 @@
     "nsfw_deletion_count": 2
   },
   "HumanoidIN": {
-    "deletion_count": 0,
+    "deletion_count": 1,
     "nsfw_deletion_count": 3
   },
   "exec": {
@@ -34,10 +38,6 @@
   "Urizen": {
     "deletion_count": 1,
     "nsfw_deletion_count": 1
-  },
-  "zeez": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
   },
   "Vail": {
     "deletion_count": 7,
@@ -80,7 +80,7 @@
     "nsfw_deletion_count": 0
   },
   "gesake13": {
-    "deletion_count": 2,
+    "deletion_count": 5,
     "nsfw_deletion_count": 0
   },
   "baba2": {
@@ -96,11 +96,11 @@
     "nsfw_deletion_count": 0
   },
   "DynamiteDuxer": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "GPerson": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "crystal123": {
@@ -120,6 +120,22 @@
     "nsfw_deletion_count": 0
   },
   "coonu": {
+    "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "beastrouen": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "thegame": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Gollum688": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "irc678": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
