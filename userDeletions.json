@@ -150,5 +150,13 @@
   "Brenzo": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
+  },
+  "Psicosis": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "darkness": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
   }
 }
