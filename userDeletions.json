@@ -12,7 +12,7 @@
     "nsfw_deletion_count": 0
   },
   "oOo": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "dots27": {
@@ -24,7 +24,7 @@
     "nsfw_deletion_count": 0
   },
   "xiaomi1991": {
-    "deletion_count": 3,
+    "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
   "Iliveinaqube": {
@@ -64,7 +64,7 @@
     "nsfw_deletion_count": 0
   },
   "Lonya": {
-    "deletion_count": 2,
+    "deletion_count": 5,
     "nsfw_deletion_count": 0
   },
   "Barbwire": {
@@ -168,7 +168,7 @@
     "nsfw_deletion_count": 0
   },
   "Psicosis": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "darkness": {
@@ -184,7 +184,7 @@
     "nsfw_deletion_count": 0
   },
   "dongbing": {
-    "deletion_count": 1,
+    "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
   "Poby": {
@@ -224,6 +224,14 @@
     "nsfw_deletion_count": 0
   },
   "TabStability": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Pegasus": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "swamp": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
