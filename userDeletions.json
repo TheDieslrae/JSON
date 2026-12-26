@@ -23,6 +23,10 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
+  "HumanoidIN": {
+    "deletion_count": 4,
+    "nsfw_deletion_count": 0
+  },
   "Vail": {
     "deletion_count": 7,
     "nsfw_deletion_count": 0
@@ -80,7 +84,7 @@
     "nsfw_deletion_count": 0
   },
   "saveondisc": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "VidiM": {
@@ -133,10 +137,6 @@
   },
   "irc678": {
     "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
-  "HumanoidIN": {
-    "deletion_count": 3,
     "nsfw_deletion_count": 0
   },
   "axsrax": {
@@ -216,7 +216,7 @@
     "nsfw_deletion_count": 0
   },
   "Pegasus": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "swamp": {
