@@ -222,5 +222,9 @@
   "swamp": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
+  },
+  "Willy": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
   }
 }
