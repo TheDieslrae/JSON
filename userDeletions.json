@@ -4,7 +4,7 @@
     "nsfw_deletion_count": 0
   },
   "zeez": {
-    "deletion_count": 3,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "limeman": {
@@ -22,14 +22,6 @@
   "DanCousins": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
-  },
-  "Zabal": {
-    "deletion_count": 0,
-    "nsfw_deletion_count": 1
-  },
-  "Urizen": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 1
   },
   "Vail": {
     "deletion_count": 7,
@@ -116,6 +108,10 @@
     "nsfw_deletion_count": 0
   },
   "acexxxxx": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Urizen": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
