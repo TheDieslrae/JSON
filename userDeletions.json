@@ -27,18 +27,6 @@
     "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
-  "Vail": {
-    "deletion_count": 7,
-    "nsfw_deletion_count": 0
-  },
-  "goodstudent": {
-    "deletion_count": 4,
-    "nsfw_deletion_count": 0
-  },
-  "xiaomi1991": {
-    "deletion_count": 3,
-    "nsfw_deletion_count": 0
-  },
   "lastninja": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
@@ -69,6 +57,10 @@
   },
   "Spline": {
     "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "goodstudent": {
+    "deletion_count": 3,
     "nsfw_deletion_count": 0
   },
   "gesake13": {
@@ -221,6 +213,10 @@
   },
   "swamp": {
     "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "xiaomi1991": {
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "Willy": {
