@@ -84,7 +84,7 @@
     "nsfw_deletion_count": 0
   },
   "DynamiteDuxer": {
-    "deletion_count": 24,
+    "deletion_count": 25,
     "nsfw_deletion_count": 0
   },
   "GPerson": {
@@ -216,7 +216,7 @@
     "nsfw_deletion_count": 0
   },
   "xiaomi1991": {
-    "deletion_count": 3,
+    "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
   "Willy": {
@@ -272,6 +272,14 @@
     "nsfw_deletion_count": 0
   },
   "m0rphl1ng": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "LemonSamurai": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "SuzuhaShirogane": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
