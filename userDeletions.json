@@ -4,7 +4,7 @@
     "nsfw_deletion_count": 0
   },
   "zeez": {
-    "deletion_count": 4,
+    "deletion_count": 5,
     "nsfw_deletion_count": 1
   },
   "limeman": {
@@ -140,7 +140,7 @@
     "nsfw_deletion_count": 0
   },
   "martin1551": {
-    "deletion_count": 9,
+    "deletion_count": 13,
     "nsfw_deletion_count": 4
   },
   "litmonlit": {
@@ -201,7 +201,7 @@
   },
   "aleph": {
     "deletion_count": 1,
-    "nsfw_deletion_count": 0
+    "nsfw_deletion_count": 1
   },
   "FortuneSeller": {
     "deletion_count": 1,
@@ -312,7 +312,15 @@
     "nsfw_deletion_count": 1
   },
   "xiaoxi": {
-    "deletion_count": 2,
+    "deletion_count": 3,
+    "nsfw_deletion_count": 0
+  },
+  "sc13": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "thegreatestbobby": {
+    "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
 }
