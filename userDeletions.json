@@ -32,7 +32,7 @@
     "nsfw_deletion_count": 0
   },
   "Sacagawea": {
-    "deletion_count": 2,
+    "deletion_count": 3,
     "nsfw_deletion_count": 0
   },
   "dovakinn": {
@@ -192,7 +192,7 @@
     "nsfw_deletion_count": 0
   },
   "flower_power": {
-    "deletion_count": 3,
+    "deletion_count": 4,
     "nsfw_deletion_count": 3
   },
   "LittleNightOwl": {
@@ -336,6 +336,14 @@
     "nsfw_deletion_count": 0
   },
   "lzy007": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "hadesky": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "mz123": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
