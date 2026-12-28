@@ -140,7 +140,7 @@
     "nsfw_deletion_count": 0
   },
   "martin1551": {
-    "deletion_count": 13,
+    "deletion_count": 14,
     "nsfw_deletion_count": 4
   },
   "litmonlit": {
@@ -168,7 +168,7 @@
     "nsfw_deletion_count": 0
   },
   "dongbing": {
-    "deletion_count": 5,
+    "deletion_count": 6,
     "nsfw_deletion_count": 0
   },
   "Poby": {
@@ -192,7 +192,7 @@
     "nsfw_deletion_count": 0
   },
   "Adonis142857": {
-    "deletion_count": 2,
+    "deletion_count": 3,
     "nsfw_deletion_count": 0
   },
   "Sacagawea": {
@@ -232,7 +232,7 @@
     "nsfw_deletion_count": 0
   },
   "jesterrace": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "fad2": {
@@ -332,6 +332,10 @@
     "nsfw_deletion_count": 0
   },
   "yuna": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "lzy007": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
