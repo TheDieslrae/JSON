@@ -36,7 +36,7 @@
     "nsfw_deletion_count": 0
   },
   "Lonya": {
-    "deletion_count": 24,
+    "deletion_count": 25,
     "nsfw_deletion_count": 0
   },
   "Barbwire": {
@@ -156,7 +156,7 @@
     "nsfw_deletion_count": 0
   },
   "darkness": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "waiter7": {
@@ -320,6 +320,14 @@
     "nsfw_deletion_count": 0
   },
   "thegreatestbobby": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "fantinity": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "fridge": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
