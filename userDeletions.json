@@ -8,7 +8,7 @@
     "nsfw_deletion_count": 1
   },
   "limeman": {
-    "deletion_count": 2,
+    "deletion_count": 5,
     "nsfw_deletion_count": 0
   },
   "oOo": {
@@ -47,14 +47,6 @@
     "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
-  "lastninja": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
-  "Lonya": {
-    "deletion_count": 25,
-    "nsfw_deletion_count": 0
-  },
   "Barbwire": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
@@ -73,6 +65,10 @@
   },
   "piizhju6l": {
     "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Lonya": {
+    "deletion_count": 24,
     "nsfw_deletion_count": 0
   },
   "Spline": {
