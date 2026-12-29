@@ -386,5 +386,9 @@
   "ICA": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
+  },
+  "thane": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
   }
 }
