@@ -5,14 +5,14 @@
   },
   "zeez": {
     "deletion_count": 6,
-    "nsfw_deletion_count": 1
+    "nsfw_deletion_count": 2
   },
   "limeman": {
     "deletion_count": 5,
     "nsfw_deletion_count": 0
   },
   "oOo": {
-    "deletion_count": 3,
+    "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
   "dots27": {
@@ -44,7 +44,7 @@
     "nsfw_deletion_count": 0
   },
   "bk1": {
-    "deletion_count": 2,
+    "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
   "sc13": {
@@ -68,7 +68,7 @@
     "nsfw_deletion_count": 0
   },
   "Lonya": {
-    "deletion_count": 25,
+    "deletion_count": 26,
     "nsfw_deletion_count": 0
   },
   "Spline": {
@@ -80,7 +80,7 @@
     "nsfw_deletion_count": 0
   },
   "gesake13": {
-    "deletion_count": 7,
+    "deletion_count": 13,
     "nsfw_deletion_count": 0
   },
   "qingfeng": {
@@ -148,11 +148,11 @@
     "nsfw_deletion_count": 0
   },
   "axsrax": {
-    "deletion_count": 10,
+    "deletion_count": 11,
     "nsfw_deletion_count": 0
   },
   "martin1551": {
-    "deletion_count": 15,
+    "deletion_count": 20,
     "nsfw_deletion_count": 4
   },
   "litmonlit": {
@@ -164,7 +164,7 @@
     "nsfw_deletion_count": 0
   },
   "Psicosis": {
-    "deletion_count": 3,
+    "deletion_count": 6,
     "nsfw_deletion_count": 0
   },
   "darkness": {
@@ -228,7 +228,7 @@
     "nsfw_deletion_count": 0
   },
   "xiaomi1991": {
-    "deletion_count": 4,
+    "deletion_count": 5,
     "nsfw_deletion_count": 0
   },
   "Willy": {
@@ -260,7 +260,7 @@
     "nsfw_deletion_count": 0
   },
   "Conelix": {
-    "deletion_count": 2,
+    "deletion_count": 3,
     "nsfw_deletion_count": 0
   },
   "Captainstab": {
@@ -296,7 +296,7 @@
     "nsfw_deletion_count": 0
   },
   "uncover4197": {
-    "deletion_count": 1,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "WomboKombo": {
@@ -324,7 +324,7 @@
     "nsfw_deletion_count": 0
   },
   "fridge": {
-    "deletion_count": 1,
+    "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
   "yuna": {
@@ -348,6 +348,34 @@
     "nsfw_deletion_count": 0
   },
   "peace": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "FugitiveFish": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "mrsmithb": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "TheFranswer": {
+    "deletion_count": 3,
+    "nsfw_deletion_count": 0
+  },
+  "horsecode": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "ProbableClaude": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "crayfish": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Catania08": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
