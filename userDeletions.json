@@ -40,7 +40,7 @@
     "nsfw_deletion_count": 0
   },
   "hellstorm": {
-    "deletion_count": 2,
+    "deletion_count": 3,
     "nsfw_deletion_count": 0
   },
   "bk1": {
@@ -50,6 +50,10 @@
   "sc13": {
     "deletion_count": 2,
     "nsfw_deletion_count": 1
+  },
+  "Turin": {
+    "deletion_count": 2,
+    "nsfw_deletion_count": 0
   },
   "nixeaton": {
     "deletion_count": 1,
@@ -267,10 +271,6 @@
     "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
-  "Turin": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
   "ferocia": {
     "deletion_count": 2,
     "nsfw_deletion_count": 0
@@ -381,13 +381,17 @@
   },
   "abstroos": {
     "deletion_count": 1,
-    "nsfw_deletion_count": 0
+    "nsfw_deletion_count": 1
   },
   "ICA": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
   "thane": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "geg": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
