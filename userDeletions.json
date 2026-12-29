@@ -398,5 +398,9 @@
   "smoke1999": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
+  },
+  "techz": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
   }
 }
