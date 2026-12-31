@@ -1,8 +1,4 @@
 {
-  "zeez": {
-    "deletion_count": 7,
-    "nsfw_deletion_count": 2
-  },
   "limeman": {
     "deletion_count": 5,
     "nsfw_deletion_count": 0
@@ -20,7 +16,7 @@
     "nsfw_deletion_count": 0
   },
   "HumanoidIN": {
-    "deletion_count": 5,
+    "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
   "ldsssqs": {
@@ -67,38 +63,6 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
-  "GPerson": {
-    "deletion_count": 2,
-    "nsfw_deletion_count": 0
-  },
-  "DynamiteDuxer": {
-    "deletion_count": 24,
-    "nsfw_deletion_count": 0
-  },
-  "coonu": {
-    "deletion_count": 2,
-    "nsfw_deletion_count": 0
-  },
-  "beastrouen": {
-    "deletion_count": 4,
-    "nsfw_deletion_count": 0
-  },
-  "thegame": {
-    "deletion_count": 3,
-    "nsfw_deletion_count": 0
-  },
-  "Gollum688": {
-    "deletion_count": 2,
-    "nsfw_deletion_count": 0
-  },
-  "gesake13": {
-    "deletion_count": 11,
-    "nsfw_deletion_count": 0
-  },
-  "irc678": {
-    "deletion_count": 3,
-    "nsfw_deletion_count": 0
-  },
   "axsrax": {
     "deletion_count": 11,
     "nsfw_deletion_count": 0
@@ -109,6 +73,10 @@
   },
   "litmonlit": {
     "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "DynamiteDuxer": {
+    "deletion_count": 23,
     "nsfw_deletion_count": 0
   },
   "Brenzo": {
@@ -123,7 +91,23 @@
     "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
+  "gesake13": {
+    "deletion_count": 8,
+    "nsfw_deletion_count": 0
+  },
   "waiter7": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "zeez": {
+    "deletion_count": 6,
+    "nsfw_deletion_count": 2
+  },
+  "thegame": {
+    "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "coonu": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
@@ -148,6 +132,10 @@
     "nsfw_deletion_count": 0
   },
   "amerzone": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "GPerson": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
@@ -219,8 +207,16 @@
     "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
+  "beastrouen": {
+    "deletion_count": 3,
+    "nsfw_deletion_count": 0
+  },
   "bbllyy": {
     "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "irc678": {
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "feng9148": {
@@ -384,6 +380,10 @@
     "nsfw_deletion_count": 0
   },
   "morksew": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Gollum688": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
