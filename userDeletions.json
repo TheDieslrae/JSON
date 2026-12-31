@@ -67,10 +67,6 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
-  "bibfortuna": {
-    "deletion_count": 3,
-    "nsfw_deletion_count": 0
-  },
   "GPerson": {
     "deletion_count": 2,
     "nsfw_deletion_count": 0
@@ -236,6 +232,10 @@
     "nsfw_deletion_count": 0
   },
   "Captainstab": {
+    "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "bibfortuna": {
     "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
