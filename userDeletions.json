@@ -67,18 +67,6 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
-  "baba2": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
-  "saveondisc": {
-    "deletion_count": 2,
-    "nsfw_deletion_count": 0
-  },
-  "gesake13": {
-    "deletion_count": 12,
-    "nsfw_deletion_count": 0
-  },
   "VidiM": {
     "deletion_count": 1,
     "nsfw_deletion_count": 2
@@ -129,6 +117,10 @@
   },
   "Gollum688": {
     "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "gesake13": {
+    "deletion_count": 11,
     "nsfw_deletion_count": 0
   },
   "irc678": {
@@ -229,6 +221,10 @@
   },
   "Willy": {
     "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "saveondisc": {
+    "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
   "teide": {
