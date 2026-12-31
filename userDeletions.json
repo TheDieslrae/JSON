@@ -63,10 +63,6 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
-  "DynamiteDuxer": {
-    "deletion_count": 23,
-    "nsfw_deletion_count": 0
-  },
   "axsrax": {
     "deletion_count": 7,
     "nsfw_deletion_count": 0
@@ -244,6 +240,10 @@
     "nsfw_deletion_count": 0
   },
   "SuzuhaShirogane": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "DynamiteDuxer": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
