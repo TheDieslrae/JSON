@@ -63,20 +63,12 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
-  "axsrax": {
-    "deletion_count": 11,
-    "nsfw_deletion_count": 0
-  },
-  "martin1551": {
-    "deletion_count": 44,
-    "nsfw_deletion_count": 4
-  },
-  "litmonlit": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
   "DynamiteDuxer": {
     "deletion_count": 23,
+    "nsfw_deletion_count": 0
+  },
+  "axsrax": {
+    "deletion_count": 7,
     "nsfw_deletion_count": 0
   },
   "Brenzo": {
@@ -100,7 +92,7 @@
     "nsfw_deletion_count": 0
   },
   "zeez": {
-    "deletion_count": 6,
+    "deletion_count": 7,
     "nsfw_deletion_count": 2
   },
   "thegame": {
@@ -275,6 +267,10 @@
     "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
+  "martin1551": {
+    "deletion_count": 40,
+    "nsfw_deletion_count": 4
+  },
   "sqy2407": {
     "deletion_count": 0,
     "nsfw_deletion_count": 1
@@ -384,6 +380,10 @@
     "nsfw_deletion_count": 0
   },
   "Gollum688": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "villagej": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   }
