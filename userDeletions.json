@@ -1,8 +1,4 @@
 {
-  "Agouri": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
   "zeez": {
     "deletion_count": 7,
     "nsfw_deletion_count": 2
@@ -71,10 +67,6 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
-  "gesake13": {
-    "deletion_count": 13,
-    "nsfw_deletion_count": 0
-  },
   "qingfeng": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
@@ -85,6 +77,10 @@
   },
   "saveondisc": {
     "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "gesake13": {
+    "deletion_count": 12,
     "nsfw_deletion_count": 0
   },
   "VidiM": {
