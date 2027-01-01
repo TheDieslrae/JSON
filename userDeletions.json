@@ -20,7 +20,7 @@
     "nsfw_deletion_count": 0
   },
   "Sacagawea": {
-    "deletion_count": 3,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "dovakinn": {
@@ -61,18 +61,6 @@
   },
   "magroz": {
     "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
-  "amerzone": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
-  "GPerson": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
-  "Adonis142857": {
-    "deletion_count": 5,
     "nsfw_deletion_count": 0
   },
   "goodstudent": {
@@ -157,6 +145,10 @@
   },
   "bbllyy": {
     "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Adonis142857": {
+    "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
   "irc678": {
