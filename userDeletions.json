@@ -1,8 +1,4 @@
 {
-  "oOo": {
-    "deletion_count": 4,
-    "nsfw_deletion_count": 0
-  },
   "dots27": {
     "deletion_count": 4,
     "nsfw_deletion_count": 2
@@ -12,11 +8,15 @@
     "nsfw_deletion_count": 0
   },
   "HumanoidIN": {
-    "deletion_count": 4,
+    "deletion_count": 3,
     "nsfw_deletion_count": 0
   },
   "ldsssqs": {
     "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "oOo": {
+    "deletion_count": 3,
     "nsfw_deletion_count": 0
   },
   "Sacagawea": {
@@ -52,7 +52,7 @@
     "nsfw_deletion_count": 0
   },
   "aubert22": {
-    "deletion_count": 2,
+    "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
   "ipdr01": {
@@ -61,34 +61,6 @@
   },
   "magroz": {
     "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
-  "coonu": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
-  "dongbing": {
-    "deletion_count": 7,
-    "nsfw_deletion_count": 0
-  },
-  "Poby": {
-    "deletion_count": 2,
-    "nsfw_deletion_count": 0
-  },
-  "usherxupeng": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
-  "gesake13": {
-    "deletion_count": 7,
-    "nsfw_deletion_count": 0
-  },
-  "flower_power": {
-    "deletion_count": 4,
-    "nsfw_deletion_count": 3
-  },
-  "LittleNightOwl": {
-    "deletion_count": 9,
     "nsfw_deletion_count": 0
   },
   "amerzone": {
@@ -115,8 +87,16 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
+  "flower_power": {
+    "deletion_count": 3,
+    "nsfw_deletion_count": 3
+  },
   "TabStability": {
     "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "dongbing": {
+    "deletion_count": 6,
     "nsfw_deletion_count": 0
   },
   "Pegasus": {
@@ -181,6 +161,10 @@
   },
   "irc678": {
     "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "Poby": {
+    "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
   "feng9148": {
@@ -301,6 +285,10 @@
   },
   "peace": {
     "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "gesake13": {
+    "deletion_count": 6,
     "nsfw_deletion_count": 0
   },
   "FugitiveFish": {
