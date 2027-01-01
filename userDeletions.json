@@ -63,14 +63,6 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
-  "axsrax": {
-    "deletion_count": 7,
-    "nsfw_deletion_count": 0
-  },
-  "Brenzo": {
-    "deletion_count": 2,
-    "nsfw_deletion_count": 0
-  },
   "Psicosis": {
     "deletion_count": 6,
     "nsfw_deletion_count": 0
@@ -217,6 +209,10 @@
   },
   "Captainstab": {
     "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "axsrax": {
+    "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
   "bibfortuna": {
@@ -380,6 +376,10 @@
     "nsfw_deletion_count": 0
   },
   "Gollum688": {
+    "deletion_count": 1,
+    "nsfw_deletion_count": 0
+  },
+  "Brenzo": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
