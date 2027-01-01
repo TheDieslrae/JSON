@@ -63,18 +63,6 @@
     "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
-  "goodstudent": {
-    "deletion_count": 2,
-    "nsfw_deletion_count": 0
-  },
-  "aleph": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 1
-  },
-  "FortuneSeller": {
-    "deletion_count": 1,
-    "nsfw_deletion_count": 0
-  },
   "flower_power": {
     "deletion_count": 3,
     "nsfw_deletion_count": 3
@@ -125,6 +113,10 @@
   },
   "teide": {
     "deletion_count": 2,
+    "nsfw_deletion_count": 0
+  },
+  "goodstudent": {
+    "deletion_count": 1,
     "nsfw_deletion_count": 0
   },
   "jesterrace": {
@@ -238,6 +230,10 @@
   "xiaoxi": {
     "deletion_count": 4,
     "nsfw_deletion_count": 0
+  },
+  "aleph": {
+    "deletion_count": 0,
+    "nsfw_deletion_count": 1
   },
   "thegreatestbobby": {
     "deletion_count": 1,
