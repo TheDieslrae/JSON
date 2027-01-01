@@ -1,8 +1,4 @@
 {
-  "dots27": {
-    "deletion_count": 5,
-    "nsfw_deletion_count": 2
-  },
   "DanCousins": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
@@ -39,6 +35,10 @@
     "deletion_count": 4,
     "nsfw_deletion_count": 0
   },
+  "dots27": {
+    "deletion_count": 4,
+    "nsfw_deletion_count": 2
+  },
   "sc13": {
     "deletion_count": 2,
     "nsfw_deletion_count": 1
@@ -62,10 +62,6 @@
   "magroz": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
-  },
-  "flower_power": {
-    "deletion_count": 3,
-    "nsfw_deletion_count": 3
   },
   "TabStability": {
     "deletion_count": 2,
@@ -98,6 +94,10 @@
   "Spline": {
     "deletion_count": 3,
     "nsfw_deletion_count": 0
+  },
+  "flower_power": {
+    "deletion_count": 2,
+    "nsfw_deletion_count": 3
   },
   "djdingo": {
     "deletion_count": 3,
