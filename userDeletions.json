@@ -1,6 +1,6 @@
 {
   "HumanoidIN": {
-    "deletion_count": 3,
+    "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
   "ldsssqs": {
@@ -58,14 +58,6 @@
   "magroz": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
-  },
-  "flower_power": {
-    "deletion_count": 3,
-    "nsfw_deletion_count": 3
-  },
-  "djdingo": {
-    "deletion_count": 3,
-    "nsfw_deletion_count": 1
   },
   "Willy": {
     "deletion_count": 2,
@@ -199,6 +191,10 @@
     "deletion_count": 2,
     "nsfw_deletion_count": 0
   },
+  "flower_power": {
+    "deletion_count": 2,
+    "nsfw_deletion_count": 3
+  },
   "VidiM": {
     "deletion_count": 1,
     "nsfw_deletion_count": 2
@@ -302,6 +298,10 @@
   "Catania08": {
     "deletion_count": 1,
     "nsfw_deletion_count": 0
+  },
+  "djdingo": {
+    "deletion_count": 2,
+    "nsfw_deletion_count": 1
   },
   "abstroos": {
     "deletion_count": 1,
